@@ -46,7 +46,7 @@
 
 import random
 
-# ---------- Board Class ----------
+
 class Board:
     def __init__(self):
         self.__grid = [[" " for _ in range(3)] for _ in range(3)]
@@ -64,13 +64,13 @@ class Board:
 
     def check_winner(self, symbol):
         for i in range(3):
-            if all(self.__grid[i][j] == symbol for j in range(3)):  # row
+            if all(self.__grid[i][j] == symbol for j in range(3)):  
                 return True
-            if all(self.__grid[j][i] == symbol for j in range(3)):  # column
+            if all(self.__grid[j][i] == symbol for j in range(3)): 
                 return True
-        if all(self.__grid[i][i] == symbol for i in range(3)):      # diagonal
+        if all(self.__grid[i][i] == symbol for i in range(3)):     
             return True
-        if all(self.__grid[i][2 - i] == symbol for i in range(3)):  # anti-diagonal
+        if all(self.__grid[i][2 - i] == symbol for i in range(3)): 
             return True
         return False
 
@@ -78,7 +78,7 @@ class Board:
         return all(cell != " " for row in self.__grid for cell in row)
 
 
-# ---------- Player Classes ----------
+
 class Player:
     def __init__(self, name, symbol):
         self.name = name
@@ -104,14 +104,14 @@ class HumanPlayer(Player):
 
 class ComputerPlayer(Player):
     def make_move(self, board):
-        print(f"{self.name} is thinking...")
+        print(f"{self.name} is think some time  ")
         while True:
             row, col = random.randint(0, 2), random.randint(0, 2)
             if board.update(row, col, self.symbol):
                 break
 
 
-# ---------- Game Class ----------
+
 class Game:
     def __init__(self, player1, player2):
         self.board = Board()
@@ -129,18 +129,18 @@ class Game:
 
             if self.board.check_winner(player.symbol):
                 self.board.display()
-                print(f"{player.name} wins! 🎉")
+                print(f"{player.name} wins!")
                 break
 
             if self.board.is_full():
                 self.board.display()
-                print("It's a draw! 🤝")
+                print("It's a draw! ")
                 break
 
             self.switch_turns()
 
 
-# ---------- Main ----------
+
 if __name__ == "__main__":
     print("Welcome to Tic-Tac-Toe!")
     mode = input("Play with a friend (1) or vs computer (2)? ")
