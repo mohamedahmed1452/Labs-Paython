@@ -1,0 +1,22 @@
+[
+    {
+        "product": "a",
+        "price": 2,
+        "discounted": 1.8
+    },
+    {
+        "product": "a",
+        "price": 3,
+        "discounted": 2.7
+    },
+    {
+        "product": "v",
+        "price": 4,
+        "discounted": 3.6
+    },
+    {
+        "product": "s",
+        "price": 5,
+        "discounted": 4.5
+    }
+]

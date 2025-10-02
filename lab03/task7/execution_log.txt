@@ -1,0 +1,5 @@
+math_automation ran in 2.0832 seconds
+math_automation ran in 3.7929 seconds
+math_automation ran in 0.7589 seconds
+math_automation ran in 2.0253 seconds
+math_automation ran in 6.3043 seconds

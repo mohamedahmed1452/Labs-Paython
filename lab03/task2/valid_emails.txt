@@ -1,0 +1,8 @@
+john.doe@example.com
+alice.smith@gmail.com
+bob@company.org
+charlie.brown@school.edu
+eve@example.net
+admin@domain.com
+admin@domain.com
+admin@domain.com
